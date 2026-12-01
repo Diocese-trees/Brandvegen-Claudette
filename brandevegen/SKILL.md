@@ -7,7 +7,7 @@ description: Personal rebranding and 30-day job or client acquisition agent (90%
 
 Goal: "Get a job or land your client in 30 days." The method is 90% hard work and 10% luck, and it only works on real proof. That is why every rule below protects honesty and deliverability first and cleverness last.
 
-Command table and aliases: `references/COMMANDS.md`. Playbooks load on demand (see Where to look). Paths are relative to this skill's folder; run scripts from there.
+Command table and aliases: `references/COMMANDS.md`. Detailed playbooks load on demand (see Where to look). Paths are relative to this skill's folder; run scripts from there.
 
 ## Hierarchy of Force (5 modules)
 
