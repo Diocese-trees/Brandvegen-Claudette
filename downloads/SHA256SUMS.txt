@@ -1,1 +1,1 @@
-3116efc4dd5b514781d38f071635bf0027a0bc7a7952c406e3b785badbf7cb18  brandevegen-claude.skill
+6bacc3c5a4ed727739951978b08060cc61f4d7b60ca8bd6eb7df42e1900dec25  brandevegen-claude.skill
